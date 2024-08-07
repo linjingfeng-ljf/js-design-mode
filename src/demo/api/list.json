@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "《JS》",
+    "price": 100,
+    "discount": 1
+  },
+  {
+    "id": 2,
+    "name": "《JAVA》",
+    "price": 200,
+    "discount": 1
+  },
+  {
+    "id": 3,
+    "name": "《英语》",
+    "price": 10,
+    "discount": 0
+  },
+  {
+    "id": 4,
+    "name": "《数学》",
+    "price": 98,
+    "discount": 0
+  }
+]

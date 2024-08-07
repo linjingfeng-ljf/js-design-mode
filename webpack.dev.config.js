@@ -31,5 +31,16 @@ module.exports = {
     },
     open: true, // 自动打开浏览器
     port: 9000, // 端口
+    proxy: [
+      // 以下二选一都可以
+      {
+        context: ["/list"],
+        target: "http://127.0.0.1:8880",
+      },
+      {
+        context: ["/demo/api"],
+        target: "http://localhost:8880",
+      },
+    ],
   },
 };

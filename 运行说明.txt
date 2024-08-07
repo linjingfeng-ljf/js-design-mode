@@ -1,0 +1,18 @@
+一、coding-255 文件夹是案例代码，可参考
+
+二、release 文件夹，打包演示用的，没啥用
+
+三、src\demo\api 文件夹，运行服务
+	先安装 npm i -g http-server
+	在当前 api 文件夹 cmd，运行 http-server -p 8880
+
+四、运行项目
+	npm run dev
+
+五、案例项目文件
+	src\demo 整个文件夹
+
+六、3个实战示例
+	src\interview1（面试题1）
+	src\interview2（面试题2）
+	src\demo（实战案例）
